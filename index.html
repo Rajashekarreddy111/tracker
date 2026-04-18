@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Study Progress Tracker</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Focused learning dashboard</p>
+          <h1>Study Progress Tracker</h1>
+          <p class="hero-text">
+            Track each topic day by day, keep your progress saved automatically,
+            and stay consistent across Java, DSA, JavaScript, and Gen AI.
+          </p>
+        </div>
+
+        <div class="hero-panel">
+          <div class="progress-ring">
+            <div class="progress-ring-inner">
+              <span id="progress">0%</span>
+              <small>complete</small>
+            </div>
+          </div>
+
+          <div class="quick-stats">
+            <article class="stat-card">
+              <span class="stat-label">Tasks done</span>
+              <strong id="completed-count">0</strong>
+            </article>
+            <article class="stat-card">
+              <span class="stat-label">Tasks left</span>
+              <strong id="remaining-count">0</strong>
+            </article>
+            <article class="stat-card">
+              <span class="stat-label">Days finished</span>
+              <strong id="completed-days">0</strong>
+            </article>
+          </div>
+        </div>
+      </header>
+
+      <main class="tracker-layout">
+        <section class="summary-card">
+          <div>
+            <p class="section-label">Overall progress</p>
+            <h2>Keep the streak moving</h2>
+          </div>
+
+          <div class="summary-actions">
+            <button id="expand-all" class="secondary-btn" type="button">
+              Expand all
+            </button>
+            <button id="reset-progress" class="ghost-btn" type="button">
+              Reset progress
+            </button>
+          </div>
+
+          <div class="progress-bar" aria-label="Overall study progress">
+            <div id="progress-fill"></div>
+          </div>
+
+          <p id="status-message" class="status-message">
+            Your progress is saved in this browser automatically.
+          </p>
+        </section>
+
+        <section>
+          <div class="section-heading">
+            <div>
+              <p class="section-label">Study plan</p>
+              <h2>Daily roadmap</h2>
+            </div>
+          </div>
+          <div id="plan" class="plan-grid"></div>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
